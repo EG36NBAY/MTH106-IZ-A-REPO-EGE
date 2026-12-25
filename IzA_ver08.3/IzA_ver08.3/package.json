@@ -1,0 +1,12 @@
+{
+  "name": "iskoprusu-iz-a",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MTH106 dönem projesi, İz A: İşKöprüsü ön sıralama prototipi. Bütün veri sentetiktir.",
+  "scripts": {
+    "test": "node --test testler/*.test.js",
+    "veri": "node araclar/veri-uret.js",
+    "belge": "node araclar/belge-uret.js",
+    "tek-dosya": "node araclar/tek-dosya.js"
+  }
+}
